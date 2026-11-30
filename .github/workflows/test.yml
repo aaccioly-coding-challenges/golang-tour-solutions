@@ -37,7 +37,7 @@ jobs:
 
       - name: Check test coverage
         id: coverage
-        uses: vladopajic/go-test-coverage@6890500b00a7e5862e54662c04ea9fa7c799ce1e # v2
+        uses: vladopajic/go-test-coverage@ea9375dbb658d88563d407afcf2a02463c81edea # v2
         continue-on-error: true
         with:
           config: ./.testcoverage.yml
